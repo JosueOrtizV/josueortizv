@@ -3,11 +3,11 @@
 </p>
 
 <h1 align="center">Hola, soy Josué Ortiz <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"></h1>
-<h3 align="center">Desarrollador Full Stack & Ingeniero Mecatrónico</h3>
+<h3 align="center">Full Stack Engineer & Tech Lead | Ingeniero Mecatrónico</h3>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2563EB&center=true&vCenter=true&width=550&lines=Desarrollador+Full+Stack;Arquitecturas+Web+Headless;TypeScript+%7C+Next.js+15+%7C+Laravel+12+%7C+Docker;Sistemas+en+Tiempo+Real+e+IA+Generativa">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2563EB&center=true&vCenter=true&width=550&lines=Desarrollador+Full+Stack;Arquitecturas+Web+Headless;TypeScript+%7C+Next.js+15+%7C+Laravel+12+%7C+Docker;Sistemas+en+Tiempo+Real+e+IA+Generativa" alt="Typing SVG" />
+  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2563EB&center=true&vCenter=true&width=550&lines=Full+Stack+Engineer+%26+Tech+Lead;Arquitecturas+Web+Headless;TypeScript+%7C+Next.js+15+%7C+Laravel+12+%7C+Docker;Sistemas+en+Tiempo+Real+e+IA+Generativa">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2563EB&center=true&vCenter=true&width=550&lines=Full+Stack+Engineer+%26+Tech+Lead;Arquitecturas+Web+Headless;TypeScript+%7C+Next.js+15+%7C+Laravel+12+%7C+Docker;Sistemas+en+Tiempo+Real+e+IA+Generativa" alt="Typing SVG" />
   </a>
 </p>
 
@@ -36,20 +36,20 @@
 
 ```yaml
 Nombre: Josué de Jesús Ortiz Vela
-Rol: Desarrollador Full Stack / Arquitecto de Software
+Rol: Full Stack Engineer & Tech Lead
 Ubicación: Xalapa, Veracruz, México (Disponible Remoto)
-Educación: Lic. en Ingeniería Mecatrónica
-Puesto Actual: Desarrollador Full Stack @ Clevercloud
+Educación: Ing. en Mecatrónica (Titulado)
+Puesto Actual: Full Stack Engineer & Tech Lead @ Clevercloud (15–20 devs)
 Enfoque:
-  - Arquitecturas Web Headless y APIs Desacopladas
+  - Integraciones ERP (SAP), CFDI & Cifrado Criptográfico
   - Sistemas Distribuidos y Redes en Tiempo Real
-  - Infraestructura Cloud e IA Generativa
+  - Arquitecturas Web Headless e IA Generativa
 ```
 
 > **`LOG_SISTEMA:`** Inicializando perfil...  
 > **`ESTADO:`** `[OPTIMIZADO PARA PRODUCCIÓN]` 🚀
 
-- 💼 **Experiencia Comercial:** Desarrollo de interfaces reactivas e integraciones de backend seguras en **Clevercloud** con Vue.js, PHP y MySQL. Implementé el flujo de integración nativa para el aprovisionamiento digital de **Apple Wallet** bajo estrictos protocolos de cifrado.
+- 💼 **Liderazgo e Ingeniería Empresarial:** **Full Stack Engineer & Tech Lead** en **Clevercloud**, liderando técnicamente a un equipo de **15–20 desarrolladores** (revisiones de código PRs, arquitectura, mentoría) e implementando integraciones críticas: sincronización en tiempo real de ventas/inventarios con **SAP ERP**, facturación electrónica (**CFDI**), OAuth 2.0 y aprovisionamiento nativo de **Apple Wallet** bajo cifrado estricto.
 - 🎓 **Rigor de Ingeniería:** Formación en Mecatrónica combinando pensamiento de sistemas de control, optimización algorítmica y diseño de arquitecturas escalables en la nube.
 - 🚀 **Impacto Real en Producción:** Arquitectura integral de **CETEC Xalapa** mediante Next.js 15 y Laravel 12, logrando posicionamiento en el **Top 10 orgánico de Google**, más de 11,100 impresiones mensuales y una tasa de rebote del 0.4%.
 - 🎙️ **Sistemas Autónomos en la Nube e IA:** Desarrollo de **RecordingBot** ([recordingbot.josueortiz.dev](https://recordingbot.josueortiz.dev)), plataforma SaaS de minutas ejecutivas con workers en Chromium headless, captura AV con PulseAudio/FFmpeg e inteligencia con Google Gemini AI.
@@ -124,7 +124,7 @@ Enfoque:
 
 ### 🤝 Conectemos
 
-Actualmente estoy abierto a oportunidades como **Desarrollador Full Stack Mid-Level / Ingeniero de Software** (Remoto o Híbrido). Si tu equipo busca a un desarrollador con criterio arquitectónico sólido, experiencia práctica en producción y pasión por sistemas complejos:
+Actualmente estoy abierto a oportunidades como **Full Stack Engineer / Tech Lead** (Remoto o Híbrido). Si tu equipo busca a un ingeniero con criterio arquitectónico sólido, experiencia práctica en producción y pasión por sistemas complejos:
 
 - 🌐 **Portafolio:** [josueortiz.dev](https://josueortiz.dev/)
 - 💼 **LinkedIn:** [linkedin.com/in/josue-ortizv](https://www.linkedin.com/in/josue-ortizv)

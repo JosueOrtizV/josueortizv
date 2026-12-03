@@ -3,11 +3,11 @@
 </p>
 
 <h1 align="center">Hi, I'm Josué Ortiz <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"></h1>
-<h3 align="center">Full Stack Software Engineer & Mechatronics Engineer</h3>
+<h3 align="center">Full Stack Engineer & Tech Lead | Mechatronics Engineer</h3>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2563EB&center=true&vCenter=true&width=550&lines=Full+Stack+Software+Engineer;High-Performance+Headless+Web+Architectures;TypeScript+%7C+Next.js+15+%7C+Laravel+12+%7C+Docker;Real-Time+Systems+%26+Agentic+AI+Pipelines">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2563EB&center=true&vCenter=true&width=550&lines=Full+Stack+Software+Engineer;High-Performance+Headless+Web+Architectures;TypeScript+%7C+Next.js+15+%7C+Laravel+12+%7C+Docker;Real-Time+Systems+%26+Agentic+AI+Pipelines" alt="Typing SVG" />
+  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2563EB&center=true&vCenter=true&width=550&lines=Full+Stack+Engineer+%26+Tech+Lead;High-Performance+Headless+Web+Architectures;TypeScript+%7C+Next.js+15+%7C+Laravel+12+%7C+Docker;Real-Time+Systems+%26+Agentic+AI+Pipelines">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2563EB&center=true&vCenter=true&width=550&lines=Full+Stack+Engineer+%26+Tech+Lead;High-Performance+Headless+Web+Architectures;TypeScript+%7C+Next.js+15+%7C+Laravel+12+%7C+Docker;Real-Time+Systems+%26+Agentic+AI+Pipelines" alt="Typing SVG" />
   </a>
 </p>
 
@@ -36,20 +36,20 @@
 
 ```yaml
 Name: Josué de Jesús Ortiz Vela
-Role: Full Stack Software Engineer / Architect
+Role: Full Stack Engineer & Tech Lead
 Location: Xalapa, Veracruz, Mexico (Remote)
 Education: B.S. in Mechatronics Engineering
-Current: Full Stack Developer @ Clevercloud
+Current: Full Stack Engineer & Tech Lead @ Clevercloud (15–20 devs)
 Focus:
-  - Headless Web & Decoupled APIs
+  - Enterprise ERP (SAP), CFDI & Cryptographic Integrations
   - Distributed & Real-Time Systems
-  - Cloud Infrastructure & AI
+  - Headless Web & Generative AI
 ```
 
 > **`SYSTEM_LOG:`** Initializing profile...  
 > **`STATUS:`** `[OPTIMIZED FOR PRODUCTION]` 🚀
 
-- 💼 **Commercial Experience:** Engineering reactive web interfaces and secure backend integrations at **Clevercloud** using Vue.js, PHP, and MySQL. Specialized in implementing asynchronous digital provisioning flows for **Apple Wallet**.
+- 💼 **Leadership & Enterprise Engineering:** Serving as **Full Stack Engineer & Tech Lead** at **Clevercloud**, technically guiding a squad of **15–20 developers** (PR code reviews, architecture, mentoring) while delivering mission-critical integrations: real-time **SAP ERP** sales/inventory sync, automated **CFDI** electronic invoicing, OAuth 2.0, and **Apple Wallet** digital card provisioning under strict encryption.
 - 🎓 **Engineering Rigor:** Mechatronics background bridging low-level hardware thinking, algorithmic performance, and scalable cloud software architecture.
 - 🚀 **Proven Production Impact:** Architected **CETEC Xalapa** using Next.js 15 and Laravel 12, achieving **Google Top 10 organic ranking**, 11K+ monthly impressions, and an ultra-low 0.4% bounce rate.
 - 🎙️ **Autonomous Cloud & AI Systems:** Architected **RecordingBot** ([recordingbot.josueortiz.dev](https://recordingbot.josueortiz.dev)), an enterprise meeting intelligence assistant with headless Chromium workers, PulseAudio/FFmpeg AV capture, and Google Gemini AI executive summaries.
@@ -124,7 +124,7 @@ Focus:
 
 ### 🤝 Let's Connect
 
-I'm currently open to **Mid-Level Full Stack Developer / Software Engineer** roles (Remote or Hybrid). If you are looking for an engineer with strong architectural judgment, hands-on production experience, and deep curiosity for complex systems:
+I'm currently open to **Full Stack Engineer / Tech Lead** roles (Remote or Hybrid). If you are looking for an engineer with strong architectural judgment, hands-on production experience, and deep curiosity for complex systems:
 
 - 🌐 **Portfolio:** [josueortiz.dev](https://josueortiz.dev/)
 - 💼 **LinkedIn:** [linkedin.com/in/josue-ortizv](https://www.linkedin.com/in/josue-ortizv)
